@@ -1,0 +1,105 @@
+{
+  "theme": "Dark",
+  "archetype": "Archetype 4 (Swiss & High-Contrast) mixed with Archetype 5 (Luxury) for a premium, authoritative enterprise tech feel.",
+  "typography": {
+    "headings": {
+      "font_family": "Cabinet Grotesk, sans-serif",
+      "weights": ["font-extrabold", "font-black"],
+      "usage": "Massive oversized hero text, section titles. High-contrast, sharp, and authoritative."
+    },
+    "body": {
+      "font_family": "Satoshi, sans-serif",
+      "weights": ["font-normal", "font-medium"],
+      "usage": "Executive summaries, descriptions, readable blocks of text."
+    },
+    "accent_mono": {
+      "font_family": "IBM Plex Mono, monospace",
+      "weights": ["font-medium"],
+      "usage": "Impact metrics, tech stack tags, code snippets, dates on timeline, small uppercase labels."
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tighter leading-none",
+      "h2": "text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-none",
+      "h3": "text-xl sm:text-2xl tracking-tight",
+      "body": "text-base leading-relaxed text-zinc-400",
+      "labels": "text-xs uppercase tracking-[0.2em] font-mono"
+    }
+  },
+  "colors": {
+    "background": {
+      "primary": "#09090B",
+      "secondary": "#18181B"
+    },
+    "surface": {
+      "default": "#18181B",
+      "hover": "#27272A",
+      "glass": "bg-zinc-900/60 backdrop-blur-xl"
+    },
+    "text": {
+      "primary": "#FAFAFA",
+      "secondary": "#A1A1AA",
+      "muted": "#52525B"
+    },
+    "accent": {
+      "primary": "#F59E0B",
+      "hover": "#D97706",
+      "subtle": "rgba(245, 158, 11, 0.1)"
+    },
+    "border": {
+      "default": "#27272A",
+      "focus": "#F59E0B"
+    }
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous spacing. Asymmetrical layout. High contrast.",
+    "containers": "max-w-7xl mx-auto px-6 md:px-12 lg:px-24",
+    "section_spacing": "py-24 md:py-32",
+    "grid_system": {
+      "bento_portfolio": "grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-6 md:gap-8",
+      "timeline": "Relative container with an absolute left border acting as the timeline spine."
+    },
+    "surfaces": "Sharp corners or very subtle rounding (rounded-sm/md). 1px solid borders (border-zinc-800). No heavy drop shadows; use inner borders and glow."
+  },
+  "motion_and_interaction": {
+    "scroll_reveal": "Framer Motion: fade in and slide up (y: 20 -> 0) with a spring transition. Stagger children for lists/grids.",
+    "hover_states": "Cards lift slightly (-translate-y-1) and border color shifts to zinc-700. Magnetic effect on CTA buttons if possible.",
+    "micro_interactions": "Animated counters for Impact Metrics (framer-motion useSpring). Animated text underlines on hover for links.",
+    "cursor": "Optional custom cursor that expands over clickable elements (mix-blend-difference)."
+  },
+  "sections_direction": {
+    "Navbar": "Sticky header. Crystal Glassmorphism (bg-zinc-950/70 backdrop-blur-xl border-b border-zinc-800/50). Logo on left, links on right. Resume CTA highlighted.",
+    "Hero": "Massive left-aligned typography. 'Solution Engineering Leader'. Animated tagline switching roles/focus. Portrait image in an asymmetrical sharp rectangular crop (not a circle). Subtle grain/noise texture overlay on the background.",
+    "About_and_Metrics": "Split layout. Left: Executive summary (Satoshi body). Right: Massive metrics grid (23% win-rate, 50% cycle reduction) counting up using IBM Plex Mono.",
+    "Experience_Timeline": "Vertical line. Cards for Infobip (5 roles), Ozonetel, Adani. Interactive hover reveals tech used. Focus on clean data display.",
+    "Skills_Cloud": "Interactive grid or floating matrix of mono-font tags (Value Engineering, Generative AI, CPaaS, etc.). Accent color highlights key AI skills.",
+    "AI_Portfolio": "The core. Bento grid. 9 projects (Rossmann, RAG Myntra, etc.). Cards feature sharp borders, subtle gradient backgrounds on hover, tech tags (mono), and direct live/github links (lucide-react icons).",
+    "Case_Studies": "Enterprise featured studies (Apollo 247, Manipal, etc.). Dark mode cards with high-contrast typography.",
+    "Education_and_Certs": "Minimalist list. 1px bottom border separators (border-collapse look).",
+    "Footer_Contact": "Massive typography 'LET'S TALK' (text-[10vw]). Large email link, social links, resume download. High contrast footer."
+  },
+  "media": {
+    "profile_portrait": {
+      "url": "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMHByb2Zlc3Npb25hbCUyMG1hbiUyMGxvb2tpbmclMjBhdCUyMGNhbWVyYXxlbnwwfHx8fDE3ODEwOTg3MTh8MA&ixlib=rb-4.1.0&q=85",
+      "usage": "Hero section portrait. Place in a sharp, rectangular container, possibly with grayscale filter that turns color on hover."
+    },
+    "enterprise_case_studies_bg": {
+      "url": "https://images.unsplash.com/photo-1758691737182-d42aefd6dee8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBlbnRlcnByaXNlJTIwb2ZmaWNlJTIwZ2xhc3N8ZW58MHx8fHwxNzgxMDk4NzE4fDA&ixlib=rb-4.1.0&q=85",
+      "usage": "Use as a very dark, low-opacity background or card image for the Case Studies section."
+    },
+    "ai_projects_texture": {
+      "url": "https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "usage": "Use as a subtle hover reveal image or texture behind the AI Portfolio Bento Grid. Must have heavy dark overlay (bg-black/80)."
+    }
+  },
+  "accessibility_and_testing": {
+    "contrast": "Ensure all text meets APCA/WCAG AA standards against the zinc-950 background. Specifically check accent color (amber-500) against white text if used as a solid button.",
+    "data_testid": "MANDATORY: Add role-based data-testid attributes to all interactive elements (buttons, links, form inputs, navigation items, metric counters). E.g., data-testid='hero-resume-button', data-testid='nav-link-about'."
+  },
+  "instructions_to_main_agent": [
+    "Strictly use React, Tailwind CSS, framer-motion, and lucide-react.",
+    "Do not hallucinate any information. Use ONLY the experience, projects, metrics, and education details provided in the problem statement.",
+    "Apply pure HTML/Tailwind for layouts. No Shadcn/UI for structural layout components unless for specific complex interactive logic.",
+    "Ensure 'Cabinet Grotesk', 'Satoshi', and 'IBM Plex Mono' are imported via Google Fonts or Fontshare in the index.html or global CSS.",
+    "Execute all layout as pure static frontend. No backend, no DB."
+  ]
+}
