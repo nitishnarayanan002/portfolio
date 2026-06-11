@@ -1,6 +1,6 @@
 import { motion, useInView, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { useEffect, useRef } from "react";
-import { Terminal, ArrowUpRight, Sparkles, Boxes } from "lucide-react";
+import { Terminal, Sparkles, Boxes } from "lucide-react";
 import { claudeStudio } from "@/data/portfolio";
 
 function Counter({ value, suffix }) {
@@ -64,7 +64,7 @@ export default function ClaudeStudio() {
                 </motion.div>
 
                 {/* Stats */}
-                <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-ink-800 border border-ink-800 mb-16">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-ink-800 border border-ink-800 mb-16">
                     {claudeStudio.stats.map((s, i) => (
                         <motion.div
                             key={s.label}
@@ -155,7 +155,7 @@ export default function ClaudeStudio() {
                     </span>
                 </motion.div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-5 mb-20">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-5">
                     {claudeStudio.deployments.map((d, i) => (
                         <motion.div
                             key={d.client}
@@ -183,36 +183,6 @@ export default function ClaudeStudio() {
                         </motion.div>
                     ))}
                 </div>
-
-                {/* Atlas POCs */}
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.6 }}
-                    className="border border-ink-800 bg-ink-900/30 p-6 lg:p-8"
-                    data-testid="claude-atlas-block"
-                >
-                    <div className="flex items-center justify-between flex-wrap gap-3 mb-5">
-                        <h3 className="font-display font-extrabold text-xl text-ink-100 tracking-tight flex items-center gap-2">
-                            <ArrowUpRight className="h-4 w-4 text-amber" />
-                            Atlas Workspace POCs & Dashboards
-                        </h3>
-                        <span className="label-mono text-ink-500">
-                            {claudeStudio.atlas.length}+ artefacts · related work
-                        </span>
-                    </div>
-                    <div className="flex flex-wrap gap-2">
-                        {claudeStudio.atlas.map((a) => (
-                            <span
-                                key={a}
-                                className="label-mono text-[11px] border border-ink-700 hover:border-amber/60 hover:text-amber transition-colors text-ink-300 px-2.5 py-1.5"
-                            >
-                                {a}
-                            </span>
-                        ))}
-                    </div>
-                </motion.div>
             </div>
         </section>
     );
