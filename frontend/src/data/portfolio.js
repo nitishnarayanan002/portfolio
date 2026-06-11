@@ -377,6 +377,7 @@ export const claudeStudio = {
         { value: 137, suffix: "+", label: "Artefacts shipped" },
         { value: 12, suffix: "", label: "Custom Claude Skills" },
         { value: 6, suffix: "", label: "Enterprise client builds" },
+        { value: 20, suffix: "+", label: "Workspace POCs & dashboards" },
     ],
     skills: [
         {
@@ -492,7 +493,28 @@ export const claudeStudio = {
                 "Company intelligence report, Infobip capability mapping and flow specifications for D2C subscription engagement.",
         },
     ],
-    atlas: [],
+    atlas: [
+        "AgentOS GTM Analysis",
+        "AI Costs Report",
+        "Infobip Status",
+        "AI Adoption Report",
+        "Internal Agents Platform — Executive Overview",
+        "Voice SBC Global Overview",
+        "DevDays 2026 — AI Tips & Tricks",
+        "Customer intent on SF from Zoominfo",
+        "DevDays 2026 — Infobip",
+        "Platform Operations — Connectivity Team",
+        "Observability dashboard POC",
+        "Sales Transcript Analysis",
+        "Support QBR Showcase",
+        "AgentOS Pricing",
+        "AgentOS Incidents Overview",
+        "AgentOS Workshop — Live Presentation",
+        "Workshop Demo",
+        "AgentOS Self-Service Tracker",
+        "AgentOS Pricing for Partners",
+        "AgentOS Selected Accounts — EMEA",
+    ],
 };
 
 
