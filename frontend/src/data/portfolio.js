@@ -242,7 +242,7 @@ export const caseStudies = [
 ];
 
 export const skills = {
-    "Value Engineering & Sales": [
+    "Customer Value & GTM": [
         "Customer Value Lifecycle",
         "Value Assessment",
         "Business Case Development",
@@ -522,7 +522,7 @@ export const education = [
     {
         school: "International Institute of Information Technology Bangalore",
         degree: "Executive PG Programme in Machine Learning & Artificial Intelligence",
-        period: "Oct 2024 — Feb 2026",
+        period: "2024 — 2026",
         sub: "with upGrad",
     },
     {
@@ -538,7 +538,7 @@ export const education = [
 ];
 
 export const certifications = [
-    "Executive Post Graduate Programme in Machine Learning and Artificial Intelligence — IIIT Bangalore & upGrad (Oct 2024)",
+    "Executive Post Graduate Programme in Machine Learning and Artificial Intelligence — IIIT Bangalore & upGrad (2024 — 2026)",
     "IBM Enterprise Design Thinking Practitioner",
     "IBM New Collar Professional Skills",
     "API and Webservice Introduction",

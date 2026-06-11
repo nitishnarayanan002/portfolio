@@ -78,7 +78,7 @@ export default function About() {
                             <span className="text-ink-100">Claude Code</span> —
                             building SE performance dashboards and automated
                             reporting — and coach my team to ship the same way.
-                            I&apos;m pursuing an Executive PG in ML &amp; AI at{" "}
+                            I&apos;ve completed an Executive PG in ML &amp; AI at{" "}
                             <span className="text-ink-100">IIIT Bangalore</span>{" "}
                             because SE leaders of the next 5 years need to
                             understand AI architecturally, not just commercially.

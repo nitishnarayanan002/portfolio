@@ -50,7 +50,7 @@ export default function Education() {
                                     data-testid={`edu-${i}`}
                                     className="py-6 border-b border-ink-800 group hover:bg-ink-900/40 transition-colors -mx-4 px-4"
                                 >
-                                    <div className="flex items-start justify-between flex-wrap gap-3">
+                                    <div className="flex items-start justify-between gap-6">
                                         <div className="max-w-xl">
                                             <h3 className="font-display font-bold text-lg sm:text-xl text-ink-100 group-hover:text-amber transition-colors">
                                                 {e.degree}
@@ -65,7 +65,7 @@ export default function Education() {
                                                 )}
                                             </p>
                                         </div>
-                                        <span className="label-mono text-ink-500">
+                                        <span className="label-mono text-ink-500 shrink-0 whitespace-nowrap mt-1">
                                             {e.period}
                                         </span>
                                     </div>
