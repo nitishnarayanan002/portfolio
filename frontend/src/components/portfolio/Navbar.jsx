@@ -7,6 +7,7 @@ const links = [
     { id: "about", label: "About" },
     { id: "experience", label: "Experience" },
     { id: "case-studies", label: "Case Studies" },
+    { id: "claude-studio", label: "Claude Studio" },
     { id: "portfolio", label: "AI Portfolio" },
     { id: "skills", label: "Skills" },
     { id: "education", label: "Education" },

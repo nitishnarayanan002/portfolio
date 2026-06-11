@@ -43,9 +43,11 @@ export default function About() {
                                 01 · About
                             </div>
                             <h2 className="font-display font-black text-4xl sm:text-5xl tracking-tightest leading-none text-ink-100">
-                                Outcomes,
+                                Hands on the keyboard.
                                 <br />
-                                not artefacts.
+                                Eyes on the
+                                <br />
+                                <span className="text-amber">outcome.</span>
                             </h2>
                         </motion.div>
                     </div>

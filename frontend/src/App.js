@@ -5,6 +5,7 @@ import Marquee from "@/components/portfolio/Marquee";
 import About from "@/components/portfolio/About";
 import Experience from "@/components/portfolio/Experience";
 import CaseStudies from "@/components/portfolio/CaseStudies";
+import ClaudeStudio from "@/components/portfolio/ClaudeStudio";
 import AIPortfolio from "@/components/portfolio/AIPortfolio";
 import Skills from "@/components/portfolio/Skills";
 import EducationSection from "@/components/portfolio/Education";
@@ -20,6 +21,7 @@ function App() {
                 <About />
                 <Experience />
                 <CaseStudies />
+                <ClaudeStudio />
                 <AIPortfolio />
                 <Skills />
                 <EducationSection />

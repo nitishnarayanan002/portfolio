@@ -11,9 +11,9 @@ export const profile = {
     headline:
         "Solution Engineering Lead @ Infobip · Helping enterprises deploy Agentic AI & Conversational CX · IIIT Bangalore ML/AI",
     summary:
-        "Enterprise SaaS leader with 9+ years driving measurable customer outcomes. Currently leading the Solution Engineering Chapter at Infobip. Expert in translating customer business challenges into value-driven solutions and managing the customer value lifecycle from discovery through adoption and expansion. Proven ability to build and scale high-performing teams.",
+        "Enterprise SaaS leader with 10+ years driving measurable customer outcomes. Currently leading the Solution Engineering Chapter at Infobip. Expert in translating customer business challenges into value-driven solutions and managing the customer value lifecycle from discovery through adoption and expansion. Proven ability to build and scale high-performing teams.",
     longSummary:
-        "9 years. One consistent obsession: turning communication technology into measurable business outcomes — not just implementations, but results that show up in win rates, sales cycles, and customer journeys. I lead the North and South India Solution Engineering team at Infobip. Over the last few years, we've improved deal win rates by ~23% and cut average sales cycles from ~3 months to nearly half — not by working harder, but by building better frameworks for how we discover, design, and deliver solutions.",
+        "A decade in. One consistent obsession: turning communication technology into measurable business outcomes — not just implementations, but results that show up in win rates, sales cycles, and customer journeys. I lead the North and South India Solution Engineering team at Infobip. Over the last few years, we've improved deal win rates by ~23% and cut average sales cycles from ~3 months to nearly half — not by working harder, but by building better frameworks for how we discover, design, and deliver solutions.",
     photo: "/assets/profile.png",
     resume: "/assets/Nitish_Narayanan_Resume.pdf",
     contact: {
@@ -26,7 +26,7 @@ export const profile = {
         "Solution Engineering Chapter Lead",
         "Enterprise SaaS · CPaaS · Agentic AI",
         "Outcome-led selling, not feature-led",
-        "9+ years turning tech into business impact",
+        "10+ years turning tech into business impact",
     ],
 };
 
@@ -44,7 +44,7 @@ export const metrics = [
         sub: "From ~3 months to ~6 weeks",
     },
     {
-        value: 9,
+        value: 10,
         suffix: "+",
         label: "Years in enterprise SaaS",
         sub: "CPaaS · Conversational AI · CX",
@@ -162,6 +162,7 @@ export const caseStudies = [
     {
         client: "Apollo 247",
         slug: "apollo",
+        logo: "/assets/logo_apollo.png",
         vertical: "Healthcare",
         problem:
             "Patient communication bottleneck in diagnostic query handling.",
@@ -172,6 +173,7 @@ export const caseStudies = [
     {
         client: "Manipal Hospitals",
         slug: "manipal",
+        logo: "/assets/logo_manipal.png",
         vertical: "Healthcare",
         problem:
             "Appointment friction and no-shows across 15+ centers.",
@@ -182,6 +184,7 @@ export const caseStudies = [
     {
         client: "Narayana Health",
         slug: "narayana",
+        logo: "/assets/logo_narayana.png",
         vertical: "Healthcare",
         problem:
             "Fragmented patient engagement across multiple geographies and languages.",
@@ -192,6 +195,7 @@ export const caseStudies = [
     {
         client: "TVS Automobiles",
         slug: "tvs",
+        logo: "/assets/logo_tvs.png",
         vertical: "Automotive",
         problem: "Lead routing inefficiencies and slow service coordination.",
         solution:
@@ -365,6 +369,154 @@ export const projects = [
         size: "md",
     },
 ];
+
+export const claudeStudio = {
+    intro:
+        "As Solution Engineering Chapter Lead, I don't just sell automation — I ship it. Over the last few months I've built a personal Claude Code studio: a library of reusable AI Skills + client-specific deployments that compress how an enterprise SE team discovers, designs and delivers solutions.",
+    stats: [
+        { value: 137, suffix: "+", label: "Artefacts shipped" },
+        { value: 12, suffix: "", label: "Custom Claude Skills" },
+        { value: 6, suffix: "", label: "Enterprise client builds" },
+        { value: 20, suffix: "+", label: "Atlas POCs & dashboards" },
+    ],
+    skills: [
+        {
+            slug: "ai-agentic-demo-generator",
+            name: "AI Agentic Demo Generator",
+            blurb:
+                "Researches a prospect company, analyses their website, journeys, chatbots and FAQs, and autonomously picks the 1–2 highest-impact use cases — outputting a demo-ready markdown brief with tool specs.",
+            tag: "Demo Automation",
+        },
+        {
+            slug: "chatbot-builder",
+            name: "Chatbot Builder",
+            blurb:
+                "Builds and deploys a WhatsApp / RCS conversational chatbot from a use-case flow output. Wires up the Infobip AI Agents + Answers plugins with mock tools end-to-end.",
+            tag: "AgentOS",
+            highlight: true,
+        },
+        {
+            slug: "company-intelligence",
+            name: "Company Intelligence",
+            blurb:
+                "Generates a visual Word (.docx) intelligence report with charts, KPI boxes, timelines and RAG-rated challenge tables for target companies and markets.",
+            tag: "Account Research",
+        },
+        {
+            slug: "compliance-checker",
+            name: "Compliance Checker",
+            blurb:
+                "Validates regulatory requirements for messaging campaigns across geographies and channels before they hit production.",
+            tag: "Risk · Compliance",
+        },
+        {
+            slug: "flow-architect",
+            name: "Flow Architect",
+            blurb:
+                "Creates detailed technical flow specifications — API calls, data mapping, error handling and deployment steps — from a single brief.",
+            tag: "Solution Design",
+        },
+        {
+            slug: "infobip-capability-mapper",
+            name: "Infobip Capability Mapper",
+            blurb:
+                "Maps Infobip's full product portfolio to a company's needs based on industry, use-case and geography in one pass.",
+            tag: "GTM Strategy",
+        },
+        {
+            slug: "roi-strategy-builder",
+            name: "ROI Strategy Builder",
+            blurb:
+                "Builds a compelling business case and ROI strategy for Infobip AgentOS adoption — investment breakdown, revenue projections, roadmap, and a 90-day quick-win plan.",
+            tag: "Business Case",
+            highlight: true,
+        },
+        {
+            slug: "se-dashboard",
+            name: "SE Dashboard",
+            blurb:
+                "Generates a self-contained HTML pipeline dashboard for the SE team straight from live Salesforce data — per-quarter breakdowns and optional SE hours tracking.",
+            tag: "Team Ops",
+        },
+        {
+            slug: "se-weekly-snapshot",
+            name: "SE Weekly Snapshot",
+            blurb:
+                "Pulls fresh Salesforce data via the Infobip SF MCP and produces the SE team's weekly Word snapshot — no manual stitching.",
+            tag: "Team Ops",
+        },
+        {
+            slug: "session-summarizer",
+            name: "Session Summarizer",
+            blurb:
+                "Scans every output file created across sessions and produces a concise summary organised by company, skill and date.",
+            tag: "Knowledge",
+        },
+        {
+            slug: "use-case-designer",
+            name: "Use-Case Designer",
+            blurb:
+                "Designs marketing or support campaign flows with triggers, journeys, message examples and success metrics ready for review.",
+            tag: "Solution Design",
+        },
+        {
+            slug: "manipal-hospitals",
+            name: "Manipal Hospitals Skill",
+            blurb:
+                "A client-specific skill encapsulating Manipal's patient flows, channel preferences and operational constraints for faster solution turnaround.",
+            tag: "Client Specific",
+        },
+    ],
+    deployments: [
+        {
+            client: "Dominos India",
+            items: 17,
+            description:
+                "End-to-end chatbot orchestrator manifests: use cases, agent attributes, dialogs, and Python tools for customer context, menus and store information.",
+        },
+        {
+            client: "Policybazaar",
+            items: 98,
+            description:
+                "The largest single build — 98 artefacts defining chatbot state, attributes, dialogs and multiple specialised reference branches for an insurance-grade journey.",
+        },
+        {
+            client: "RareRabbit",
+            items: 12,
+            description:
+                "Agent configurations for style advisor, support, rewards concierge and store locator — plus web-crawling, loyalty and event-push tools.",
+        },
+        {
+            client: "Country Delight",
+            items: 4,
+            description:
+                "Company intelligence report, Infobip capability mapping and flow specifications for D2C subscription engagement.",
+        },
+    ],
+    atlas: [
+        "AgentOS GTM Analysis",
+        "AI Costs Report",
+        "Infobip Atlas Status",
+        "AI Adoption Report",
+        "Internal Agents Platform — Executive Overview",
+        "Voice SBC Global Overview",
+        "DevDays 2026 — AI Tips & Tricks",
+        "Customer intent on SF from Zoominfo",
+        "DevDays 2026 — Infobip Atlas",
+        "Platform Operations — Connectivity Team",
+        "Observability dashboard POC",
+        "Sales Transcript Analysis",
+        "Support QBR Showcase",
+        "AgentOS Pricing",
+        "AgentOS Incidents Overview",
+        "AgentOS Workshop — Atlas Live Presentation",
+        "Workshop Demo",
+        "AgentOS Self-Service Tracker",
+        "AgentOS Pricing for Partners",
+        "AgentOS Selected Accounts — EMEA",
+    ],
+};
+
 
 export const education = [
     {

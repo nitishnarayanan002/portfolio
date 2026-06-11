@@ -19,7 +19,7 @@ export default function AIPortfolio() {
                 >
                     <div>
                         <div className="label-mono text-amber mb-3">
-                            04 · AI Portfolio
+                            05 · AI Portfolio
                         </div>
                         <h2 className="font-display font-black text-4xl sm:text-5xl lg:text-6xl tracking-tightest leading-[0.9] text-ink-100">
                             Built with curiosity.

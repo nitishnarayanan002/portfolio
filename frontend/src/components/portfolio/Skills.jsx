@@ -19,7 +19,7 @@ export default function Skills() {
                 >
                     <div className="col-span-12 lg:col-span-8">
                         <div className="label-mono text-amber mb-3">
-                            05 · Capabilities
+                            06 · Capabilities
                         </div>
                         <h2 className="font-display font-black text-4xl sm:text-5xl lg:text-6xl tracking-tightest leading-[0.9] text-ink-100">
                             The toolkit.

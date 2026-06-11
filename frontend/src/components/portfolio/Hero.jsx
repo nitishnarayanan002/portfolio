@@ -100,7 +100,7 @@ export default function Hero() {
                             className="mt-10 max-w-2xl text-ink-400 text-base sm:text-lg leading-relaxed"
                         >
                             Enterprise SaaS leader with{" "}
-                            <span className="text-ink-100">9+ years</span> driving
+                            <span className="text-ink-100">10+ years</span> driving
                             measurable customer outcomes. I lead the{" "}
                             <span className="text-ink-100">
                                 Solution Engineering Chapter at Infobip

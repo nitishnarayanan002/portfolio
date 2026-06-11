@@ -23,7 +23,7 @@ export default function Education() {
                     className="mb-14"
                 >
                     <div className="label-mono text-amber mb-3">
-                        06 · Education, Awards & More
+                        07 · Education, Awards & More
                     </div>
                     <h2 className="font-display font-black text-4xl sm:text-5xl lg:text-6xl tracking-tightest leading-[0.9] text-ink-100">
                         The foundation.

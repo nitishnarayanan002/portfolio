@@ -57,7 +57,7 @@ export default function Contact() {
                 >
                     <div className="col-span-12">
                         <div className="label-mono text-amber mb-3">
-                            07 · Contact
+                            08 · Contact
                         </div>
                         <h2 className="font-display font-black tracking-tightest leading-[0.85] text-ink-100 text-[16vw] sm:text-[12vw] lg:text-[10vw]">
                             Let&apos;s
