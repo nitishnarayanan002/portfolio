@@ -111,6 +111,46 @@ export default function CaseStudies() {
                             <div className="absolute bottom-0 left-0 h-0.5 w-0 bg-amber group-hover:w-full transition-all duration-700"></div>
                         </motion.article>
                     ))}
+
+                    {/* And many more... */}
+                    <motion.article
+                        initial={{ opacity: 0, y: 30 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, amount: 0.15 }}
+                        transition={{ duration: 0.6, delay: caseStudies.length * 0.06 }}
+                        data-testid="case-study-more"
+                        className="group bg-ink-950 p-7 md:p-8 hover:bg-ink-900 transition-colors relative overflow-hidden flex flex-col items-start justify-center min-h-[280px]"
+                    >
+                        <div className="label-mono text-amber mb-4">
+                            And counting
+                        </div>
+                        <h3 className="font-display font-black text-3xl sm:text-4xl text-ink-100 tracking-tightest leading-[0.95]">
+                            many
+                            <br />
+                            more
+                            <span className="text-amber animate-pulse">…</span>
+                        </h3>
+                        <p className="mt-5 text-ink-400 text-sm leading-relaxed max-w-[16rem]">
+                            Hundreds of deployments across healthcare, retail,
+                            automotive and BFSI — happy to walk you through the
+                            ones most relevant to your business.
+                        </p>
+                        <button
+                            onClick={() => {
+                                const el = document.getElementById("contact");
+                                if (el)
+                                    window.scrollTo({
+                                        top: el.offsetTop - 70,
+                                        behavior: "smooth",
+                                    });
+                            }}
+                            data-testid="case-study-more-cta"
+                            className="mt-6 label-mono text-amber border-b border-amber/40 hover:border-amber pb-0.5 inline-flex items-center gap-2"
+                        >
+                            Ask me about more →
+                        </button>
+                        <div className="absolute bottom-0 left-0 h-0.5 w-0 bg-amber group-hover:w-full transition-all duration-700"></div>
+                    </motion.article>
                 </div>
             </div>
         </section>
