@@ -239,6 +239,17 @@ export const caseStudies = [
         outcome:
             "20% uplift in AMC selling within first 6 months. Instant brand-verified communication improved customer trust and timely installation.",
     },
+    {
+        client: "BankBazaar",
+        slug: "bankbazaar",
+        vertical: "BFSI",
+        problem:
+            "Customer engagement campaigns struggled with low click-through and channel fatigue on traditional SMS.",
+        solution:
+            "Onboarded BankBazaar onto RCS Business Messaging through Infobip — rich, branded conversational campaigns directly inside the messaging inbox.",
+        outcome:
+            "130% higher click-through rate on customer engagement campaigns post-rollout.",
+    },
 ];
 
 export const skills = {
@@ -374,10 +385,12 @@ export const claudeStudio = {
     intro:
         "As Solution Engineering Chapter Lead, I don't just sell automation — I ship it. Over the last few months I've built a personal Claude Code studio: a library of reusable AI Skills + client-specific deployments that compress how an enterprise SE team discovers, designs and delivers solutions.",
     stats: [
-        { value: 137, suffix: "+", label: "Artefacts shipped" },
+        { value: 140, suffix: "+", label: "Artefacts shipped" },
+        { value: 89, suffix: "", label: "YAML configs · bots, tools, agents" },
+        { value: 26, suffix: "", label: "Python scripts · generate · deploy" },
         { value: 12, suffix: "", label: "Custom Claude Skills" },
         { value: 6, suffix: "", label: "Enterprise client builds" },
-        { value: 20, suffix: "+", label: "Workspace POCs & dashboards" },
+        { value: 20, suffix: "+", label: "Internal dashboards & POCs" },
     ],
     skills: [
         {

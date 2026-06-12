@@ -64,7 +64,7 @@ export default function ClaudeStudio() {
                 </motion.div>
 
                 {/* Stats */}
-                <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-ink-800 border border-ink-800 mb-16">
+                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-px bg-ink-800 border border-ink-800 mb-16">
                     {claudeStudio.stats.map((s, i) => (
                         <motion.div
                             key={s.label}
@@ -75,7 +75,7 @@ export default function ClaudeStudio() {
                             data-testid={`claude-stat-${i}`}
                             className="bg-ink-950 p-6 lg:p-8 hover:bg-ink-900 transition-colors group"
                         >
-                            <div className="font-mono text-amber font-black text-4xl lg:text-5xl tracking-tight">
+                            <div className="font-mono text-amber font-black text-3xl lg:text-4xl tracking-tight">
                                 <Counter value={s.value} suffix={s.suffix} />
                             </div>
                             <div className="mt-3 label-mono text-ink-400">
